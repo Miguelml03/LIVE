@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>🌼 Para Lucesita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Video SIN autoplay; se reproduce con audio al pulsar Pétalos -->
+    <video id="bgVideo" class="bg-video" playsinline poster="assets/img/placeholder.jpg">
+      <source src="lucesita1.mp4" type="video/mp4">
+      
+    </video>
+
+    <div class="overlay"></div>
+
+    <header class="topbar">
+      <div class="brand">Te amo &lt;3</div>
+      <div class="controls">
+        <button id="btnPetals" class="btn" aria-label="Soltar pétalos y reproducir video">🌼 Pétalos</button>
+        <button id="btnOpenLetter" class="btn secondary" aria-haspopup="dialog" aria-controls="letterModal">💌 Abrir carta</button>
+        <a id="btnShare" class="btn" href="#" title="Compartir">🔗 Compartir</a>
+      </div>
+    </header>
+
+    <main class="hero" role="main">
+      <div class="flowers">🌼🌼🌼</div>
+      <h1 class="headline">Para ti, <span id="personName">Lucesita</span></h1>
+      <p class="message" id="mainMessage">
+        ❤️ Eres con quien quiero estar y mi mayor interés.
+      </p>
+      <div class="flowers">🌼🌼🌼</div>
+      <p class="note">Hecho con cariño ❤️ by Miguel</p>
+    </main>
+
+    <!-- Carta Interactiva -->
+    <div id="letterModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle" aria-hidden="true">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-card" role="document">
+        <button class="modal-close" id="btnCloseLetter" aria-label="Cerrar carta">✕</button>
+        <h2 id="letterTitle">Carta para <span id="personName2">Lucesita</span></h2>
+        <p class="letter-intro">Antes de leer, sube un poquito el volumen </p>
+        <div class="letter-content" id="letterContent">
+          <p>
+            Lucesita, perdóname. No quiero que esto sea solo un detalle más:
+            es mi forma de decirte que quiero estar contigo, que eres mi prioridad,
+            mi paz y mi alegría. Quiero cuidarte, escucharte y construir cada día
+            algo bonito a tu lado. ❤️
+          </p>
+          <p>Si aceptas, prometo dar lo mejor de mí. Gracias por ser tú.</p>
+        </div>
+
+        <!-- Música de la carta (opcional) -->
+        <audio id="letterAudio" preload="auto">
+          <source src="luz1.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="letter-actions">
+          <button id="btnLetterPlay" class="btn">▶ Reproducir</button>
+          <button id="btnLetterPause" class="btn ghost">⏸ Pausa</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
